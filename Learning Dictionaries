@@ -1,0 +1,18 @@
+ranks = {"Kai" : "Copper",
+        "Eli" : "Champion",
+        "Franky" : "Practical",
+        "Joe Milton" : "Goat"
+        }
+keys = ranks.keys()
+eagels = input(f"Enter a player from these option to get their rank: {keys} Enter answer here: ")
+
+
+while eagels.lower() != "q":
+    if eagels not in ranks:
+        print("Invalid input")
+    else:
+        print(ranks.get(eagels))
+    eagels = input(f"Try again? choose from {keys} or type q to quit: ")
+print("geeg")
+
+#Harvard here we come am i right???
