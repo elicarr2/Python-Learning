@@ -1,0 +1,54 @@
+import math
+
+calc =input("Which Math Function would you like to complete?\n 1 for Addition\n2 for Subtraction\n3 for Multiplication\n4 for Division\n5 for Hypotenous\n6 for Square Root\n7 for Circumference\n type q to quit: ")
+
+while calc.lower() != "q":
+
+    if calc.isdigit():
+        calc = int(calc)
+
+        if calc == 1:
+            add1 = float(input("What is your first digit? "))
+            add2 = float(input("What is your second digit? "))
+            answer = add1 + add2
+            print(answer)
+        elif calc == 2:
+            sub1 = float(input("What is your first digit? "))
+            sub2 = float(input("What is your second digit? "))
+            answer = sub1 - sub2
+            print(answer)
+        elif calc == 3:
+            mul1 = float(input("What is your first digit? "))
+            mul2 = float(input("What is your second digit? "))
+            answer = mul1 * mul2
+            print(answer)
+        elif calc == 4:
+            div1 = float(input("What is your first digit? "))
+            div2 = float(input("What is your second digit? "))
+            answer = div1 / div2
+            print(answer)
+        elif calc == 5:
+            hyp1 = float(input("What is the first length of the triangle: "))
+            hyp2 = float(input("What is the second length of the triangle: "))
+            answer = hyp1 ** 2 + hyp2 ** 2
+            hyp3 = math.sqrt(answer)
+            print(
+                f"The area of the triangle is {round(hyp3, 2)} or sqaure root of {answer}"
+            )
+        elif calc == 6:
+            sqrt1 = float(
+                input("What is the number you are trying to find the square root of? ")
+            )
+            answer = math.sqrt(sqrt1)
+            print(answer)
+        elif calc == 7:
+            radius = float(input("What is the raidus of the circle: "))
+            answer = radius * math.pi * 2
+            print(f"The circumference of the circle is: {round(answer, 2)}")
+
+    else:
+        print("Invalid input")
+
+    calc = input("\nChoose another function or type q to quit: ")
+
+print("Thank you for using this program!")
