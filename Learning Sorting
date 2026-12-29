@@ -1,0 +1,50 @@
+#--------------------------Sorting Lists------------------------
+#Lists use sort()
+
+#fruits = ["Banana", "Orange", "Apple", "Coconut"]
+#fruits.sort(reverse=True)
+#print(fruits)
+
+#--------------------------Sorting Tuples-------------------------
+
+#Tuples use the sorted() function, because sort doesn't work, since Tuples can't be changed,
+#sorted creates a new set, unlike sort which edits the original data
+
+#fruits = ("Banana", "Orange", "Apple", "Coconut")
+#fruits = tuple(sorted(fruits))
+#fruits = tuple(sorted(fruits, reverse=True))
+#print(fruits)
+
+#---------------------------Sorting Dictionaries--------------------
+
+#fruits = {"Banana": 100,
+          #"Orange": 73,
+          #"Apple": 54,
+          #"Coconut":347}
+
+#fruits = dict(sorted(fruits.items()))
+#fruits = dict(sorted(fruits.items(), key=lambda item: item[0], reverse=True))
+#fruits = dict(sorted(fruits.items(), key=lambda item: item[1]))
+#fruits = dict(sorted(fruits.items(), key=lambda item: item[1], reverse=True))
+#print(fruits)
+
+#-----------------------------Sorting Objects---------------------------
+
+class Fruit:
+    def __init__(self, name, calories):
+        self.name = name
+        self.calories = calories
+
+    def __repr__(self):
+        return f"{self.name}: {self.calories}"
+
+fruits = [Fruit("banana", 105),
+          Fruit("apple", 75),
+          Fruit("orange", 85),
+          Fruit("coconut", 320)]
+
+#fruits = sorted(fruits, key=lambda fruit: fruit.name)
+#fruits = sorted(fruits, key=lambda fruit: fruit.name, reverse=True)
+#fruits = sorted(fruits, key=lambda fruit: fruit.calories)
+#fruits = sorted(fruits, key=lambda fruit: fruit.calories, reverse=True)
+#print(fruits)
